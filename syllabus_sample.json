@@ -1,0 +1,32 @@
+{
+  "subjects": [
+    {
+      "name": "Mathematics",
+      "topics": [
+        "Algebra",
+        "Calculus",
+        "Probability & Statistics"
+      ]
+    },
+    {
+      "name": "Data Structures",
+      "topics": [
+        "Arrays & Strings",
+        "Linked Lists",
+        "Stacks & Queues",
+        "Trees",
+        "Graphs"
+      ]
+    },
+    {
+      "name": "Python Programming",
+      "topics": [
+        "Syntax & Basics",
+        "Functions & Modules",
+        "Object-Oriented Programming",
+        "File I/O",
+        "Standard Libraries"
+      ]
+    }
+  ]
+}

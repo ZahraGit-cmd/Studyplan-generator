@@ -1,0 +1,32 @@
+{
+  "resources": [
+    {
+      "subject": "Mathematics",
+      "title": "Calculus Notes (PDF)",
+      "type": "pdf",
+      "source": "Provided",
+      "url": "https://example.com/calculus_notes.pdf"
+    },
+    {
+      "subject": "Data Structures",
+      "title": "Data Structures Lecture Slides",
+      "type": "pdf",
+      "source": "Provided",
+      "url": "https://example.com/ds_slides.pdf"
+    },
+    {
+      "subject": "Python Programming",
+      "title": "Official Python Tutorial",
+      "type": "website",
+      "source": "External",
+      "url": "https://docs.python.org/3/tutorial/"
+    },
+    {
+      "subject": "Data Structures",
+      "title": "Graph Algorithms Cheat Sheet",
+      "type": "txt",
+      "source": "Provided",
+      "url": "https://example.com/graph_cheatsheet.txt"
+    }
+  ]
+}
